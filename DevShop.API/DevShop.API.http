@@ -1,0 +1,6 @@
+@DevShop.API_HostAddress = http://localhost:5258
+
+GET {{DevShop.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
